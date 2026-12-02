@@ -1,0 +1,38 @@
+# Segredos e configurações locais
+.env
+.env.*
+!.env.example
+
+# Dados locais, bases e backups
+data/*
+!data/.gitkeep
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+backups/
+imports/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Node / Next
+node_modules/
+.next/
+out/
+dist/
+build/
+
+# Logs e testes E2E
+*.log
+playwright-report/
+test-results/
