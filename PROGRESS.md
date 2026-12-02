@@ -16,7 +16,7 @@
 - [x] Interpretação de níveis/gatilhos incluída no escopo.
 - [x] DI ponderado, superfície Delta e painel macro retirados do escopo.
 - [x] Especificação de produto, análise do vídeo e UX ajustadas às três abas.
-- [ ] Commit e push inicial da documentação.
+- [x] Commit e push inicial da documentação: cd03960 em main; repositório remoto conferido via GitHub.
 - [ ] Taskplane flow nativo ativado no checkout (flow/tp.py não encontrado no Windows; requer resolução do runtime).
 - [ ] Aprovação explícita deste plano antes do Build.
 
