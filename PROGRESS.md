@@ -16,7 +16,7 @@
 - [x] Interpretação de níveis/gatilhos incluída no escopo.
 - [x] DI ponderado, superfície Delta e painel macro retirados do escopo.
 - [x] Especificação de produto, análise do vídeo e UX ajustadas às três abas.
-- [x] Commit e push inicial da documentação: cd03960 em main; repositório remoto conferido via GitHub.
+- [x] Commits e push da documentação: cd03960 e 86d9d91 em main; head remoto 86d9d91 confirmado via GitHub.
 - [ ] Taskplane flow nativo ativado no checkout (flow/tp.py não encontrado no Windows; requer resolução do runtime).
 - [ ] Aprovação explícita deste plano antes do Build.
 
@@ -26,7 +26,7 @@
 3. Gerar fixtures a partir dos inputs/cache das três abas. **Concluído.**
 4. Publicar PROJECT_SPEC.md, VIDEO_ANALYSIS.md e UI_DESIGN_SPEC.md restritos ao escopo. **Concluído localmente.**
 5. Conectar checkout ao repositório correto e alinhar branch main. **Concluído.**
-6. Fazer commit inicial e conferir árvore/remote. **Pendente.**
+6. Fazer commits documentais e conferir árvore/remote. **Concluído (cd03960, 86d9d91).**
 
 Critério de saída: diff revisado, documentação no GitHub e escopo inequívoco.
 
